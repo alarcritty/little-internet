@@ -1,0 +1,22 @@
+:irc.little-internet 001 pia :Welcome to the Internet Relay Network pia!~pia@10.10.0.1
+:irc.little-internet 002 pia :Your host is irc.little-internet, running version ngircd-27 (x86_64/pc/linux-gnu)
+:irc.little-internet 003 pia :This server has been started Fri Sep 18 2026 at 16:50:31 (IST)
+:irc.little-internet 004 pia irc.little-internet ngircd-27 abBcCFiIoqrRswx abehiIklmMnoOPqQrRstvVz
+:irc.little-internet 005 pia RFC2812 IRCD=ngIRCd CHARSET=UTF-8 CASEMAPPING=ascii PREFIX=(qaohv)~&@%+ CHANTYPES=#&+ CHANMODES=beI,k,l,imMnOPQRstVz CHANLIMIT=#&+:10 :are supported on this server
+:irc.little-internet 005 pia CHANNELLEN=50 NICKLEN=9 TOPICLEN=490 AWAYLEN=127 KICKLEN=400 MODES=5 MAXLIST=beI:50 EXCEPTS=e INVEX=I PENALTY FNC :are supported on this server
+:irc.little-internet 251 pia :There are 2 users and 0 services on 1 servers
+:irc.little-internet 254 pia 2 :channels formed
+:irc.little-internet 255 pia :I have 2 users, 0 services and 0 servers
+:irc.little-internet 265 pia 2 2 :Current local users: 2, Max: 2
+:irc.little-internet 266 pia 2 2 :Current global users: 2, Max: 2
+:irc.little-internet 250 pia :Highest connection count: 2 (2 connections received)
+:irc.little-internet 375 pia :- irc.little-internet message of the day
+:irc.little-internet 372 pia :- Welcome to the little internet. You are chatting over virtual Ethernet.
+:irc.little-internet 376 pia :End of MOTD command
+:pia!~pia@10.10.0.1 JOIN :#little-internet
+:irc.little-internet 332 pia #little-internet :where the little internet talks
+:irc.little-internet 333 pia #little-internet -Server- 1789730431
+:irc.little-internet 353 pia = #little-internet :pia pib
+:irc.little-internet 366 pia #little-internet :End of NAMES list
+:irc.little-internet NOTICE pia :Connection statistics: client 0.1 kb, server 1.7 kb.
+ERROR :Closing connection: pia[~pia@10.10.0.1] ("goodbye from piA")

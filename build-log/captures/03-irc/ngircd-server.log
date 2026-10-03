@@ -1,0 +1,26 @@
+[140882:5    0] ngIRCd 27-IPv6+IRCPLUS+SSL+SYSLOG+ZLIB-x86_64/pc/linux-gnu starting ...
+[140882:6    0] Using specified configuration file "/home/alarcritty/.little-internet-irc/ngircd.conf" ...
+[140882:4    0] No administrative information configured but required by RFC!
+[140882:6    0] File descriptor limit is 100000; "MaxConnections" is not set.
+[140882:6    0] ServerUID must not be root(0), using "nobody" instead.
+[140882:3    0] Can't change group ID to nobody(65534): Invalid argument!
+[140882:3    0] Can't drop supplementary group IDs: Operation not permitted!
+[140882:3    0] Can't change user ID to nobody(65534): Invalid argument!
+[140882:6    0] Running as user root(0), group root(0), with PID 140882.
+[140882:6    0] Not running with changed root directory.
+[140882:6    0] IO subsystem: epoll (hint size 100, initial maxfd 100, masterfd 3).
+[140882:6    0] Created pre-defined channel "#little-internet", mode "P" (no channel key, user limit 0).
+[140882:6    0] Now listening on [10.10.0.254]:6667 (socket 6).
+[140882:5    0] Server "irc.little-internet" (on "reknite") ready.
+[140882:6    3] Accepted connection 8 from "10.10.0.2:33932" on socket 6.
+[140918:4    3] Can't resolve address "10.10.0.2": Temporary failure in name resolution [getnameinfo].
+[140882:5    3] User "pib!~pib@10.10.0.2" registered (connection 8).
+[140882:6    5] Accepted connection 9 from "10.10.0.1:54990" on socket 6.
+[140934:4    5] Can't resolve address "10.10.0.1": Temporary failure in name resolution [getnameinfo].
+[140882:5    5] User "pia!~pia@10.10.0.1" registered (connection 9).
+[140882:6   11] Shutting down connection 9 (Got QUIT command) with "10.10.0.1:54990" ...
+[140882:5   11] User "pia!~pia@10.10.0.1" unregistered (connection 9): Got QUIT command.
+[140882:6   11] Connection 9 with "10.10.0.1:54990" closed (in: 0.1k, out: 1.8k).
+[140882:6   17] Shutting down connection 8 (Got QUIT command) with "10.10.0.2:33932" ...
+[140882:5   17] User "pib!~pib@10.10.0.2" unregistered (connection 8): Got QUIT command.
+[140882:6   17] Connection 8 with "10.10.0.2:33932" closed (in: 0.1k, out: 2.0k).
